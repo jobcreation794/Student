@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Registration</h1>
+
+    <form id="form">
+      <label>Full name <input name="fullName" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Phone <input name="phone" type="tel" required></label>
+      <label>Gender
+        <select name="gender" required>
+          <option value="">Select...</option>
+          <option>Female</option>
+          <option>Male</option>
+        </select>
+      </label>
+      <label>Department <input name="department" required></label>
+      <button>Register</button>
+      <p id="message" role="status"></p>
+    </form>
+
+    <p><a href="/admin">Admin: view students</a></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
